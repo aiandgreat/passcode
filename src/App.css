@@ -1,0 +1,113 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background: radial-gradient(circle, #2c3e50 0%, #000000 100%);
+}
+
+.header {
+  margin-bottom: 20px;
+  font-weight: bold;
+  font-size: 2rem;
+  color: #fff;
+  text-transform: uppercase;
+  letter-spacing: 3px;
+  text-shadow: 0 0 10px #fdd835;
+}
+
+.keypad-card {
+  background: #e0e0e0;
+  padding: 30px;
+  border-radius: 4px;
+  border-left: 8px solid #1976d2; 
+  border-right: 8px solid #d32f2f;
+  box-shadow: 0 0 25px rgba(0,0,0,0.7), inset 0 0 10px rgba(255,255,255,0.5);
+  width: 500px;
+  position: relative;
+}
+
+.keypad-card::after {
+  position: absolute;
+  bottom: 5px;
+  right: 10px;
+  font-size: 0.6rem;
+  color: #777;
+}
+
+.display-container {
+  background: #001a00; 
+  padding: 20px;
+  margin-bottom: 25px;
+  border: 2px solid #00ff41;
+  border-radius: 4px;
+  min-height: 60px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  /* Radar/HUD scanline effect */
+  background-image: linear-gradient(rgba(18, 16, 16, 0) 50%, rgba(0, 0, 0, 0.25) 50%), 
+                    linear-gradient(90deg, rgba(255, 0, 0, 0.06), rgba(0, 255, 0, 0.02), rgba(0, 0, 255, 0.06));
+  background-size: 100% 4px, 3px 100%;
+  box-shadow: 0 0 15px rgba(0, 255, 65, 0.3);
+}
+
+.display-text {
+  color: #00ff41; 
+  font-family: 'Courier New', Courier, monospace;
+  font-weight: bold;
+  font-size: 1.4rem;
+  text-shadow: 0 0 5px #00ff41;
+  text-transform: uppercase;
+}
+
+.grid-container {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr); 
+  gap: 15px;
+}
+
+.keypad-btn {
+  padding: 18px;
+  font-size: 1.2rem;
+  font-weight: 900;
+  border: 2px solid #555;
+  border-radius: 0; 
+  background: #f5f5f5;
+  color: #333;
+  cursor: pointer;
+  transition: all 0.2s;
+  text-transform: uppercase;
+}
+
+.keypad-btn:hover {
+  background: #ffffff;
+  border-color: #1976d2;
+}
+
+.keypad-btn:active { transform: scale(0.92); }
+
+.btn-enter { 
+  background: #1976d2; 
+  color: white; 
+  border-color: #0d47a1;
+}
+
+.btn-reset { 
+  background: #d32f2f; 
+  color: white; 
+  border-color: #b71c1c;
+}
+
+.btn-utility { 
+  background: #fdd835; 
+  color: #000; 
+  border-color: #fbc02d;
+}
+
+.btn-info { 
+  background: #455a64; 
+  color: white; 
+  border-color: #263238;
+}
